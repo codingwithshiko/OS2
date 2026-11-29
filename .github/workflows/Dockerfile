@@ -1,10 +1,6 @@
 
-FROM gcc:14
+FROM alpine:latest
 
 WORKDIR /app
 
-COPY icpc.cpp .
-
-RUN g++ main.cpp -o app
-
-CMD ["./app"]
+CMD ["sh"]

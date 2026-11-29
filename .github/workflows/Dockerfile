@@ -3,7 +3,7 @@ FROM gcc:14
 
 WORKDIR /app
 
-COPY main.cpp .
+COPY icpc.cpp .
 
 RUN g++ main.cpp -o app
 

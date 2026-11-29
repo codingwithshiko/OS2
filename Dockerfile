@@ -1,10 +1,6 @@
 
-FROM gcc:14
+FROM alpine:latest
 
 WORKDIR /app
 
-COPY main.cpp .
-
-RUN g++ main.cpp -o app
-
-CMD ["./app"]
+CMD ["sh"]

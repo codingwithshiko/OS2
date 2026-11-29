@@ -1,14 +1,14 @@
+
 #include <iostream>
 using namespace std;
 
 int main() {
-    double finalPrice, originalPrice, discountPercentage;
+    double finalPrice = 800;
+    double discountPercentage = 20;
 
-    cin >> discountPercentage >> finalPrice;
+    double originalPrice = finalPrice / ((100.0 - discountPercentage) / 100.0);
 
-    originalPrice = finalPrice / ((100.0 - discountPercentage) / 100.0);
+    cout << "Original Price: " << originalPrice << endl;
 
-    cout << originalPrice << endl;
-
-
+    return 0;
 }
